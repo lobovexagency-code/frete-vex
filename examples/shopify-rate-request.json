@@ -1,0 +1,27 @@
+{
+  "rate": {
+    "origin": {
+      "country": "BR",
+      "postal_code": "01001001",
+      "city": "São Paulo",
+      "province_code": "SP"
+    },
+    "destination": {
+      "country": "BR",
+      "postal_code": "70040010",
+      "city": "Brasília",
+      "province_code": "DF"
+    },
+    "items": [
+      {
+        "name": "Livro de teste",
+        "sku": "LIVRO-001",
+        "quantity": 2,
+        "grams": 350,
+        "requires_shipping": true
+      }
+    ],
+    "currency": "BRL",
+    "locale": "pt-BR"
+  }
+}

@@ -1,0 +1,3 @@
+cep_inicial,cep_final,sedex_coluna,pac_coluna,mini_coluna,sedex10_coluna,sedex12_coluna,sedex_pc_coluna,pac_pc_coluna
+01000000,01999999,L1,E1,E1,L1,L1,L1,E1
+02000000,02999999,L2,E2,E2,L2,L2,L2,E2

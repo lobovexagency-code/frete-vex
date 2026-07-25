@@ -1,0 +1,18 @@
+{
+  "rates": [
+    {
+      "service_name": "Impresso Nacional",
+      "service_code": "VEX_IMPRESSO_NACIONAL",
+      "total_price": "1151",
+      "description": "Tarifa importada da planilha",
+      "currency": "BRL"
+    },
+    {
+      "service_name": "PAC",
+      "service_code": "VEX_PAC",
+      "total_price": "2340",
+      "description": "Tarifa calculada pela planilha importada",
+      "currency": "BRL"
+    }
+  ]
+}

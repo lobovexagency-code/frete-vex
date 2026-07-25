@@ -1,0 +1,24 @@
+{
+  "name": "vex-correios-shopify-app",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/server.js",
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/parser.js && node --check src/rates.js && node --check src/cep.js && node --check src/shopify.js && node --check src/engine.js && node --check src/ui.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.2.0",
+    "pg": "^8.16.3",
+    "xlsx": "^0.18.5"
+  }
+}

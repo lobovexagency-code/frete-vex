@@ -1,0 +1,17 @@
+# Arquivo de referência caso você prefira gerenciar o app pelo Shopify CLI.
+# Para o tutorial principal, basta configurar as mesmas URLs no Dev Dashboard/Partners.
+client_id = "SUA_CLIENT_ID"
+name = "VEX Fretes Correios"
+application_url = "https://SEU-DOMINIO.com"
+embedded = false
+
+[access_scopes]
+scopes = "write_shipping"
+
+[auth]
+redirect_urls = [
+  "https://SEU-DOMINIO.com/auth/callback"
+]
+
+[webhooks]
+api_version = "2026-07"
